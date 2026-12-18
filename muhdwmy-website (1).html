@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#17152b">
+<meta name="description" content="MuhdWmy — مساحة شخصية للأفلام والمسلسلات والشطرنج والجغرافيا والأفكار.">
+<title>MuhdWmy — عالمي الصغير</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Tajawal:wght@400;500;700;800;900&display=swap');
+:root{--ink:#17152b;--muted:#77758b;--paper:#fbf9f4;--purple:#7657f6;--pink:#ff6b91;--lime:#d8f36a;--blue:#77d9ed;--line:#e9e5dd}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:'Tajawal',sans-serif}a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}
+nav{display:flex;align-items:center;justify-content:space-between;padding:22px 0;gap:20px}.logo{font-family:'DM Sans',sans-serif;font-weight:800;font-size:25px;letter-spacing:-1.5px;direction:ltr}.logo span{color:var(--purple)}.navlinks{display:flex;gap:25px;color:#625f72;font-size:15px}.navlinks a:hover{color:var(--purple)}.pill{border:1px solid var(--ink);border-radius:30px;padding:10px 18px;font-size:14px;font-weight:700}
+.hero{padding:68px 0 74px;display:grid;grid-template-columns:1.15fr .85fr;align-items:center;gap:55px}.eyebrow{display:inline-flex;align-items:center;gap:8px;background:#eeeaff;color:#5d43d2;border-radius:30px;padding:8px 14px;font-weight:700;font-size:13px}.dot{width:8px;height:8px;border-radius:50%;background:#7cdb83}.hero h1{font-size:clamp(48px,7vw,82px);line-height:1.08;letter-spacing:-2px;margin:22px 0 18px;font-weight:900}.hero h1 .paint{color:var(--purple);position:relative}.hero p{font-size:19px;line-height:1.9;color:#696679;max-width:570px;margin:0 0 28px}.actions{display:flex;gap:12px;flex-wrap:wrap}.btn{display:inline-flex;align-items:center;justify-content:center;padding:14px 22px;border-radius:14px;font-weight:800;border:1px solid var(--ink);transition:.2s}.btn.primary{background:var(--ink);color:white}.btn:hover{transform:translateY(-3px)}.btn.secondary{background:transparent}
+.art{height:420px;position:relative;display:grid;place-items:center}.orbit{width:310px;height:310px;border:1.5px dashed #c9c1ef;border-radius:50%;position:absolute}.sun{width:225px;height:225px;border-radius:48% 52% 55% 45%;background:var(--lime);display:grid;place-items:center;font-size:92px;transform:rotate(-10deg);box-shadow:18px 20px 0 #e9e2ff}.sticker{position:absolute;padding:13px 17px;border-radius:15px;font-weight:900;box-shadow:0 10px 30px #1c18301a}.s1{top:48px;right:5px;background:var(--pink);transform:rotate(8deg)}.s2{bottom:45px;left:2px;background:var(--blue);transform:rotate(-8deg)}.s3{top:45px;left:22px;background:#fff}.scribble{position:absolute;bottom:15px;right:35%;font-size:13px;color:var(--muted);transform:rotate(-5deg)}
+.marquee{background:var(--ink);color:white;padding:15px 0;overflow:hidden;white-space:nowrap;font-size:14px;font-weight:700;letter-spacing:1px}.marquee span{color:var(--lime);padding:0 22px}
+section{padding:78px 0}.section-head{display:flex;align-items:end;justify-content:space-between;gap:20px;margin-bottom:30px}.kicker{color:var(--purple);font-size:13px;font-weight:900;letter-spacing:1px}.section-head h2{font-size:clamp(32px,4vw,47px);margin:7px 0 0;line-height:1.2}.section-head p{color:var(--muted);max-width:420px;line-height:1.8;margin:0}
+.about{display:grid;grid-template-columns:.75fr 1.25fr;gap:55px;align-items:center}.about-card{background:#eeeaff;border-radius:28px;padding:34px;min-height:270px;display:flex;flex-direction:column;justify-content:space-between;transform:rotate(-2deg)}.about-card .big{font-size:66px}.about-card strong{font-size:24px}.about-copy p{font-size:18px;line-height:2;color:#696679}.chips{display:flex;gap:9px;flex-wrap:wrap}.chip{padding:8px 13px;border-radius:30px;background:white;border:1px solid var(--line);font-size:13px;font-weight:700}
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}.interest{border-radius:23px;padding:23px;min-height:245px;display:flex;flex-direction:column;justify-content:space-between;transition:.2s}.interest:hover{transform:translateY(-6px)}.interest .emoji{font-size:42px}.interest h3{font-size:25px;margin:10px 0 7px}.interest p{margin:0;color:#514e60;line-height:1.7;font-size:14px}.interest a{font-size:13px;font-weight:900;margin-top:18px;display:inline-block}.film{background:#ffd8e2}.chess{background:#dff4a1}.geo{background:#c9eff5}.series{background:#e2d9ff}
+.feature{background:#17152b;color:white;border-radius:30px;padding:40px;display:grid;grid-template-columns:1fr .8fr;gap:35px;align-items:center}.feature h2{font-size:38px;line-height:1.25;margin:10px 0}.feature p{color:#c3bfd1;line-height:1.9}.feature-art{height:230px;border-radius:22px;background:linear-gradient(135deg,#7657f6,#ff6b91);display:grid;place-items:center;font-size:95px;position:relative;overflow:hidden}.feature-art:after{content:"";position:absolute;width:230px;height:230px;border:1px solid #ffffff66;border-radius:50%}
+.social{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.social a{border:1px solid var(--line);border-radius:18px;padding:18px;display:flex;align-items:center;gap:13px;background:white;transition:.2s}.social a:hover{border-color:var(--purple);transform:translateY(-3px)}.social .icon{width:42px;height:42px;border-radius:13px;background:#eeeaff;display:grid;place-items:center;font-size:21px}.social small{display:block;color:var(--muted);margin-top:4px}
+.contact{background:#eeeaff;border-radius:30px;padding:42px;display:grid;grid-template-columns:1fr 1fr;gap:35px}.contact h2{font-size:40px;margin:5px 0}.contact p{color:#696679;line-height:1.9}.contact form{display:grid;gap:12px}.contact input,.contact textarea{width:100%;border:1px solid #d8d1f4;border-radius:12px;padding:14px 15px;font:inherit;background:#fff;outline:none}.contact textarea{min-height:115px;resize:vertical}.contact input:focus,.contact textarea:focus{border-color:var(--purple)}
+footer{padding:28px 0;display:flex;justify-content:space-between;align-items:center;gap:15px;color:var(--muted);font-size:13px}.footerlogo{font-family:'DM Sans',sans-serif;color:var(--ink);font-size:20px;font-weight:900;direction:ltr}
+@media(max-width:850px){.hero{grid-template-columns:1fr;gap:10px;padding-top:45px}.art{height:320px}.orbit{width:245px;height:245px}.sun{width:180px;height:180px;font-size:75px}.about{grid-template-columns:1fr;gap:25px}.cards{grid-template-columns:repeat(2,1fr)}.social{grid-template-columns:repeat(2,1fr)}.feature{grid-template-columns:1fr}.feature-art{height:190px}.contact{grid-template-columns:1fr}}
+@media(max-width:560px){.navlinks{display:none}.hero h1{font-size:49px}.art{height:280px}.orbit{width:220px;height:220px}.sun{width:160px;height:160px}.s1{right:0}.s2{left:0}.section-head{display:block}.section-head p{margin-top:12px}.cards{gap:10px}.interest{padding:17px;min-height:225px}.interest h3{font-size:21px}.social{grid-template-columns:1fr 1fr}.social a{padding:12px;gap:8px}.social .icon{width:36px;height:36px}.contact{padding:25px}.contact h2{font-size:32px}footer{flex-direction:column;text-align:center}}
+</style>
+</head>
+<body>
+<header class="wrap">
+<nav>
+  <a class="logo" href="#home">muhd<span>wmy.</span></a>
+  <div class="navlinks"><a href="#about">من أنا</a><a href="#interests">اهتماماتي</a><a href="#social">حساباتي</a><a href="#contact">تواصل معي</a></div>
+  <a class="pill" href="#contact">قل مرحباً ↗</a>
+</nav>
+</header>
+<main>
+<section class="wrap hero" id="home">
+  <div>
+    <div class="eyebrow"><span class="dot"></span> مرحباً بك في عالمي الصغير</div>
+    <h1>أفكار كثيرة،<br>وعالم <span class="paint">واحد.</span></h1>
+    <p>أنا محمد — أحب الحكايات التي تصنعها السينما، والتحديات التي يقدمها الشطرنج، والخرائط التي تفتح أبواب العالم. هذه مساحتي لأشارك ما أحب، كما أحب.</p>
+    <div class="actions"><a class="btn primary" href="#interests">اكتشف عالمي ↓</a><a class="btn secondary" href="#about">تعرّف عليّ</a></div>
+  </div>
+  <div class="art" aria-label="رسم تعبيري عن اهتمامات الموقع">
+    <div class="orbit"></div><div class="sun">✦</div>
+    <div class="sticker s1">🎬 حكايات</div><div class="sticker s2">♟️ أفكار</div><div class="sticker s3">🌍 فضول</div>
+    <div class="scribble">a little bit of everything</div>
+  </div>
+</section>
+<div class="marquee">FILMS <span>✳</span> SERIES <span>✳</span> CHESS <span>✳</span> GEOGRAPHY <span>✳</span> CURIOSITY <span>✳</span> FILMS <span>✳</span> SERIES <span>✳</span> CHESS</div>
+<section class="wrap" id="about">
+  <div class="section-head"><div><div class="kicker">01 — نبذة عني</div><h2>من خلف الشاشة؟</h2></div><p>ليس مطلوباً أن تكون اهتماماتنا متشابهة حتى تجتمع في مكان واحد.</p></div>
+  <div class="about">
+    <div class="about-card"><div class="big">🪐</div><strong>مساحة للفضول<br>والأشياء التي أحبها.</strong><span>MUHDWMY · EST. 2026</span></div>
+    <div class="about-copy"><p>أؤمن أن لكل شغف حكاية تستحق أن تُروى. هنا أدوّن انطباعاتي عن فيلم شاهدته، أو فكرة علقت في ذهني، أو نقلة شطرنج أدهشتني، أو مكاناً جعلني أرغب في معرفة المزيد عنه.</p><p>هذا الموقع يتطور معي؛ لا توجد قواعد صارمة، فقط فضول وحرية في التعبير.</p><div class="chips"><span class="chip">🎥 عاشق سينما</span><span class="chip">♟️ هاوي شطرنج</span><span class="chip">🗺️ مستكشف خرائط</span><span class="chip">💭 محب للأفكار</span></div></div>
+  </div>
+</section>
+<section class="wrap" id="interests">
+  <div class="section-head"><div><div class="kicker">02 — عوالم أحبها</div><h2>أربع نوافذ إلى عالمي.</h2></div><p>كل اهتمام منها يأخذني إلى عالم مختلف، وكل واحد يستحق مساحة خاصة.</p></div>
+  <div class="cards">
+    <article class="interest film"><div><div class="emoji">🎬</div><h3>الأفلام</h3><p>انطباعات، مشاهد لا تُنسى، وأفلام تستحق النقاش.</p></div><a href="#contact">قريباً: دفتر المشاهدة ↗</a></article>
+    <article class="interest series"><div><div class="emoji">📺</div><h3>المسلسلات</h3><p>شخصيات وقصص ونهايات تجعلنا نفكر طويلاً.</p></div><a href="#contact">قريباً: مراجعاتي ↗</a></article>
+    <article class="interest chess"><div><div class="emoji">♟️</div><h3>الشطرنج</h3><p>استراتيجيات، مباريات، وأفكار وراء كل نقلة.</p></div><a href="#contact">قريباً: ملاحظات الشطرنج ↗</a></article>
+    <article class="interest geo"><div><div class="emoji">🌍</div><h3>الجغرافيا</h3><p>بلدان ومدن وخرائط وحقائق توسّع نظرتنا للعالم.</p></div><a href="#contact">قريباً: حول العالم ↗</a></article>
+  </div>
+</section>
+<section class="wrap">
+  <div class="feature">
+    <div><div class="kicker" style="color:#d8f36a">03 — دفتر الملاحظات</div><h2>كل شيء يبدأ بفكرة صغيرة.</h2><p>هذه المساحة مخصصة لمقالاتك وتدويناتك القادمة. أضف هنا مراجعة فيلمك المفضل، أو صورة من رقعة شطرنج، أو حكاية عن مدينة تحلم بزيارتها.</p><a class="btn" style="background:#d8f36a;color:#17152b;border:0" href="#contact">اقترح موضوعاً ↗</a></div>
+    <div class="feature-art">📓✨</div>
+  </div>
+</section>
+<section class="wrap" id="social">
+  <div class="section-head"><div><div class="kicker">04 — ابقَ على تواصل</div><h2>روابطي حول الإنترنت.</h2></div><p>اجمع حساباتك هنا ليجدك الزوار في المكان الذي يفضلونه.</p></div>
+  <div class="social">
+    <a href="#" data-link="instagram"><span class="icon">📸</span><span><b>Instagram</b><small>الصور واللحظات</small></span></a>
+    <a href="#" data-link="youtube"><span class="icon">▶️</span><span><b>YouTube</b><small>الفيديوهات</small></span></a>
+    <a href="#" data-link="tiktok"><span class="icon">🎵</span><span><b>TikTok</b><small>مقاطع قصيرة</small></span></a>
+    <a href="#" data-link="chess"><span class="icon">♟️</span><span><b>Chess.com</b><small>تابع مبارياتي</small></span></a>
+  </div>
+  <p style="font-size:13px;color:var(--muted);margin-top:14px">ملاحظة: الروابط أعلاه تجريبية. استبدلها بروابط حساباتك الحقيقية قبل نشر الموقع.</p>
+</section>
+<section class="wrap" id="contact">
+  <div class="contact">
+    <div><div class="kicker">05 — رسالة مفتوحة</div><h2>لنتبادل الأفكار.</h2><p>هل شاهدت فيلماً رائعاً؟ هل لديك معلومة جغرافية مدهشة أو نقاش شطرنجي؟ يسعدني أن أسمع منك.</p><p><b>البريد:</b> أضف بريدك الإلكتروني هنا</p></div>
+    <form id="contactForm">
+      <input id="sender" required placeholder="اسمك" aria-label="اسمك">
+      <input id="email" type="email" required placeholder="بريدك الإلكتروني" aria-label="بريدك الإلكتروني">
+      <textarea id="message" required placeholder="اكتب رسالتك هنا..." aria-label="رسالتك"></textarea>
+      <button class="btn primary" type="submit">إرسال الرسالة ↗</button>
+      <small id="formNote" style="color:#696679;line-height:1.7">نموذج تجريبي: يحتاج إلى ربط بخدمة بريد أو خادم حتى يستقبل الرسائل فعلياً.</small>
+    </form>
+  </div>
+</section>
+</main>
+<footer class="wrap"><a class="footerlogo" href="#home">muhdwmy.</a><span>صُنع بشغف وفضول — © <span id="year"></span> MuhdWmy</span><a href="#home">العودة للأعلى ↑</a></footer>
+<script>
+document.getElementById('year').textContent = new Date().getFullYear();
+document.querySelectorAll('[data-link]').forEach(a => a.addEventListener('click', e => {
+  if (a.getAttribute('href') === '#') { e.preventDefault(); alert('أضف رابط حسابك الحقيقي في ملف الموقع أولاً.'); }
+}));
+document.getElementById('contactForm').addEventListener('submit', e => {
+  e.preventDefault();
+  const note = document.getElementById('formNote');
+  note.textContent = 'النموذج للعرض فقط حالياً. لتمكين استقبال الرسائل، اربطه ببريدك أو بخدمة نماذج عند نشر الموقع.';
+});
+</script>
+</body>
+</html>
